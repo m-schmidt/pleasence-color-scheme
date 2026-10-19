@@ -1,0 +1,45 @@
+{
+  "name": "pleasence-color-theme",
+  "displayName": "Pleasence",
+  "description": "A simple color scheme based on the default light/dark color schemes of VS Code.",
+  "version": "0.1.0",
+  "publisher": "local",
+  "license": "BSD 3-Clause",
+  "icon": "icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/m-schmidt/pleasence-color-scheme.git"
+  },
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "color-theme",
+    "dark-theme",
+    "light-theme"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Pleasence Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/pleasence-dark-color-theme.json"
+      },
+      {
+        "label": "Pleasence Light",
+        "uiTheme": "vs",
+        "path": "./themes/pleasence-light-color-theme.json"
+      }
+    ]
+  },
+  "scripts": {
+    "build": "vsce package --out dist/pleasence-color-theme.vsix"
+  },
+  "devDependencies": {
+    "@vscode/vsce": "^4.0.0"
+  }
+}
