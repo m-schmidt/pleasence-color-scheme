@@ -61,7 +61,7 @@
         "punctuation.definition.comment"
       ],
       "settings": {
-        "foreground": "#CA2C1B"
+        "foreground": "#BC2E4D"
       }
     },
     {
@@ -72,7 +72,7 @@
         "constant.other.symbol"
       ],
       "settings": {
-        "foreground": "#017e9e"
+        "foreground": "#017E9E"
       }
     },
     {
@@ -91,14 +91,14 @@
         "constant"
       ],
       "settings": {
-        "foreground": "#8b0299"
+        "foreground": "#8B0299"
       }
     },
     {
       "name": "Global definitions",
       "scope": "entity.name",
       "settings": {
-        "foreground": "#004ac1"
+        "foreground": "#004AC1"
       }
     },
     {
